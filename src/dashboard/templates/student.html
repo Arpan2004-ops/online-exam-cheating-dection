@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Exam Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Exam Portal</h1>
+        <p><a href="{{ url_for('dashboard') }}">Dashboard</a> | <a href="{{ url_for('logout') }}">Logout</a></p>
+        <p id="studentName">{{ session.username }}</p>
+
+        <div id="permissions" class="hidden">
+            <h2>Exam Permissions</h2>
+            <button id="grantCamera">Grant Camera Access</button>
+            <button id="enterFullscreen">Enter Fullscreen</button>
+            <button id="startExam">Start Exam</button>
+        </div>
+
+        <div id="exam" class="hidden">
+            <h2>Online Exam</h2>
+            <div id="timeLeft">60:00</div>
+            <div id="alerts"></div>
+            <div id="cameraPreview">
+                <video id="video" autoplay playsinline></video>
+                <canvas id="canvas" width="640" height="480" class="hidden"></canvas>
+            </div>
+            <div id="questions"></div>
+            <button id="submitBtn">Submit Exam</button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/student.js') }}"></script>
+</body>
+</html>

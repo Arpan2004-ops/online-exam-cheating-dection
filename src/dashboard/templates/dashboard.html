@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exam Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Online Exam Proctoring Dashboard</h1>
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                <ul>
+                {% for message in messages %}
+                    <li>{{ message }}</li>
+                {% endfor %}
+                </ul>
+            {% endif %}
+        {% endwith %}
+        
+        {% if session.username %}
+            <p>Welcome, {{ session.username }}! <a href="{{ url_for('logout') }}">Logout</a></p>
+            {% if session.role == 'admin' %}
+                <div class="dashboard">
+                    <a href="{{ url_for('admin') }}"><button>Admin Panel (Add Questions & View Scores)</button></a>
+                    <a href="{{ url_for('get_results') }}"><button>View All Results</button></a>
+                </div>
+            {% else %}
+                <div class="dashboard">
+                    <a href="{{ url_for('student') }}"><button>Start Exam</button></a>
+                </div>
+            {% endif %}
+        {% else %}
+            <div class="dashboard">
+                <h2>Login</h2>
+                <form method="POST" action="{{ url_for('login') }}">
+                    <input type="text" name="username" placeholder="Username (admin/student)" required><br>
+                    <input type="password" name="password" placeholder="Password" required><br>
+                    <button type="submit">Login</button>
+                </form>
+                <p>Demo: admin/admin123 | student/student123</p>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>

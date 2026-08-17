@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% block content %}
+<div id="quiz-container">
+    <h1 style="text-align: center;">{{ quiz.title }}</h1>
+    <div id="timer-box" class="timer">Time Remaining: <span id="time-left">{{ quiz.duration }}:00</span></div>
+
+    <form id="quiz-form">
+        <input type="hidden" name="quiz_id" value="{{ quiz.id }}">
+        
+        {% for q in questions %}
+        <div class="card" style="margin-bottom: 2rem;">
+            <h3>Question {{ loop.index }}: {{ q.question }}</h3>
+            <div style="display: flex; flex-direction: column; gap: 1rem; margin-top: 1.5rem;">
+                <label style="display: flex; align-items: center; cursor: pointer;">
+                    <input type="radio" name="{{ q.id }}" value="A" style="width: auto; margin-right: 12px;" required>
+                    <span>{{ q.option_a }}</span>
+                </label>
+                <label style="display: flex; align-items: center; cursor: pointer;">
+                    <input type="radio" name="{{ q.id }}" value="B" style="width: auto; margin-right: 12px;">
+                    <span>{{ q.option_b }}</span>
+                </label>
+                <label style="display: flex; align-items: center; cursor: pointer;">
+                    <input type="radio" name="{{ q.id }}" value="C" style="width: auto; margin-right: 12px;">
+                    <span>{{ q.option_c }}</span>
+                </label>
+                <label style="display: flex; align-items: center; cursor: pointer;">
+                    <input type="radio" name="{{ q.id }}" value="D" style="width: auto; margin-right: 12px;">
+                    <span>{{ q.option_d }}</span>
+                </label>
+            </div>
+        </div>
+        {% endfor %}
+
+        <button type="submit" class="btn btn-primary btn-block" style="margin-top: 1rem;">Submit Quiz</button>
+    </form>
+</div>
+
+<script>
+    // Timer Logic
+    let totalSeconds = {{ quiz.duration }} * 60;
+    const timerDisplay = document.getElementById('time-left');
+
+    const countdown = setInterval(() => {
+        const minutes = Math.floor(totalSeconds / 60);
+        const seconds = totalSeconds % 60;
+        
+        timerDisplay.textContent = `${minutes}:${seconds < 10 ? '0' : ''}${seconds}`;
+        
+        if (totalSeconds <= 0) {
+            clearInterval(countdown);
+            alert("Time's up! Your quiz is being submitted automatically.");
+            submitQuiz(); // Auto-submit
+        }
+        totalSeconds--;
+    }, 1000);
+
+    // Submission Logic
+    const form = document.getElementById('quiz-form');
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (confirm("Are you sure you want to submit your quiz?")) {
+            submitQuiz();
+        }
+    });
+
+    async function submitQuiz() {
+        clearInterval(countdown);
+        const quizId = form.querySelector('input[name="quiz_id"]').value;
+        const formData = new FormData(form);
+        const answers = {};
+        
+        // Collect answers from radio buttons
+        formData.forEach((value, key) => {
+            if (key !== 'quiz_id') answers[key] = value;
+        });
+
+        const response = await fetch('/submit_quiz', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ quiz_id: quizId, answers: answers })
+        });
+
+        const data = await response.json();
+        if (data.redirect) {
+            window.location.href = data.redirect;
+        }
+    }
+</script>
+{% endblock %}

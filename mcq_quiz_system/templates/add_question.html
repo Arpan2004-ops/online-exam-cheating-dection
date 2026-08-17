@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card" style="max-width: 600px; margin: 2rem auto;">
+    <h1>Add Question</h1>
+    <p style="color: var(--text-muted); margin-bottom: 2rem;">Quiz ID: <b>#{{ quiz_id }}</b></p>
+    <form action="/add_question/{{ quiz_id }}" method="POST">
+        <div class="form-group">
+            <label for="question">Question Text</label>
+            <textarea name="question" id="question" rows="3" placeholder="e.g. What is the output of print(2**3)?" required></textarea>
+        </div>
+        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem;">
+            <div class="form-group">
+                <label for="option_a">Option A</label>
+                <input type="text" name="option_a" id="option_a" required>
+            </div>
+            <div class="form-group">
+                <label for="option_b">Option B</label>
+                <input type="text" name="option_b" id="option_b" required>
+            </div>
+            <div class="form-group">
+                <label for="option_c">Option C</label>
+                <input type="text" name="option_c" id="option_c" required>
+            </div>
+            <div class="form-group">
+                <label for="option_d">Option D</label>
+                <input type="text" name="option_d" id="option_d" required>
+            </div>
+        </div>
+        <div class="form-group">
+            <label for="correct_answer">Correct Answer</label>
+            <select name="correct_answer" id="correct_answer" required>
+                <option value="A">Option A</option>
+                <option value="B">Option B</option>
+                <option value="C">Option C</option>
+                <option value="D">Option D</option>
+            </select>
+        </div>
+        <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+            <button type="submit" name="submit" class="btn btn-primary" style="flex: 1;">Save & Add Another</button>
+            <button type="submit" name="done" value="true" class="btn btn-success" style="flex: 1;">Save & Finish</button>
+        </div>
+    </form>
+</div>
+{% endblock %}

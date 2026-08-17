@@ -1,0 +1,33 @@
+# Environments
+.venv/
+venv/
+env/
+ENV/
+exam-cheating-detection-main1/venv/
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Logs and runtime artifacts
+*.log
+logs/
+exam-cheating-detection-main1/logs/
+recordings/
+exam-cheating-detection-main1/recordings/
+output/
+exam-cheating-detection-main1/output/
+reports/generated/
+exam-cheating-detection-main1/reports/generated/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

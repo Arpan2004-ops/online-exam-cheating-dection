@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>ExamGuard — Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --bg:      #0a0c0f;
+    --surface: #111418;
+    --card:    #161b22;
+    --border:  #21262d;
+    --text:    #e6edf3;
+    --muted:   #8b949e;
+    --green:   #3fb950;
+    --amber:   #d29922;
+    --red:     #f85149;
+    --blue:    #58a6ff;
+    --mono:    'Space Mono', monospace;
+    --sans:    'DM Sans', sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 28px;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+    position: sticky; top: 0; z-index: 10;
+  }
+  .logo {
+    font-family: var(--mono);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text);
+  }
+  .logo span { color: var(--blue); }
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .nav-links {
+    display: flex;
+    gap: 20px;
+  }
+  .nav-links a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .nav-links a:hover { color: var(--blue); }
+  .live-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: var(--green);
+    text-transform: uppercase;
+  }
+  .live-dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--green);
+    animation: pulse 1.4s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%,100% { opacity: 1; transform: scale(1); }
+    50%      { opacity: .5; transform: scale(.85); }
+  }
+  #clock {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--muted);
+  }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 20px;
+    padding: 20px 28px;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  .feed-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .feed-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    min-height: 300px;
+  }
+  .feed-card img {
+    width: 100%;
+    display: block;
+    min-height: 200px;
+    object-fit: cover;
+  }
+  .feed-overlay {
+    position: absolute;
+    top: 12px; left: 12px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .overlay-tag {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: .8px;
+    text-transform: uppercase;
+    padding: 4px 9px;
+    border-radius: 4px;
+    background: rgba(10,12,15,.75);
+    border: 1px solid var(--border);
+    backdrop-filter: blur(4px);
+  }
+  .overlay-tag.ok   { color: var(--green); border-color: rgba(63,185,80,.4); }
+  .overlay-tag.warn { color: var(--amber); border-color: rgba(210,153,34,.4); }
+  .overlay-tag.bad  { color: var(--red);   border-color: rgba(248,81,73,.4); }
+  #violation-banner {
+    display: none;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 1px solid rgba(248,81,73,.4);
+    background: rgba(248,81,73,.08);
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--red);
+    letter-spacing: .5px;
+    animation: fadeIn .3s ease;
+  }
+  #violation-banner.show { display: flex; }
+  #violation-banner svg  { flex-shrink: 0; }
+  @keyframes fadeIn { from { opacity:0; transform:translateY(-4px); } to { opacity:1; } }
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+  }
+  .card-title {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 16px;
+  }
+  .status-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .status-row:last-child { border-bottom: none; }
+  .status-label {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--muted);
+  }
+  .status-value {
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .5px;
+  }
+  .status-value.ok   { color: var(--green); }
+  .status-value.warn { color: var(--amber); }
+  .status-value.bad  { color: var(--red);   }
+  .vlog {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 240px;
+    overflow-y: auto;
+  }
+  .vlog::-webkit-scrollbar { width: 4px; }
+  .vlog::-webkit-scrollbar-track { background: transparent; }
+  .vlog::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  .vlog-empty {
+    font-size: 12px;
+    color: var(--muted);
+    text-align: center;
+    padding: 20px 0;
+  }
+  .vlog-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 10px;
+    background: rgba(248,81,73,.06);
+    border: 1px solid rgba(248,81,73,.2);
+    border-radius: 6px;
+    animation: slideIn .25s ease;
+  }
+  @keyframes slideIn { from { opacity:0; transform:translateX(8px); } to { opacity:1; } }
+  .vlog-type {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--red);
+    letter-spacing: .5px;
+  }
+  .vlog-time {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--muted);
+  }
+  .frame-counter {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--muted);
+    text-align: right;
+    padding-top: 4px;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Exam<span>Guard</span></div>
+  <div class="header-right">
+    <div class="nav-links">
+      <a href="/">Dashboard</a>
+      <a href="/student">Student</a>
+      <a href="/admin">Admin</a>
+    </div>
+    <div class="live-badge"><div class="live-dot"></div>Live</div>
+    <div id="clock">--:--:--</div>
+  </div>
+</header>
+<main>
+  <div class="feed-wrapper">
+    <div class="feed-card">
+      <img src="/video_feed" alt="Live feed"/>
+      <div class="feed-overlay">
+        <span class="overlay-tag" id="tag-face">Face: —</span>
+        <span class="overlay-tag" id="tag-gaze">Gaze: —</span>
+        <span class="overlay-tag" id="tag-eyes">Eyes: —</span>
+        <span class="overlay-tag" id="tag-mouth">Mouth: —</span>
+      </div>
+    </div>
+    <div id="violation-banner">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M8 1.5L14.5 13H1.5L8 1.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M8 6v3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="8" cy="11.5" r=".75" fill="currentColor"/>
+      </svg>
+      <span id="violation-text">—</span>
+    </div>
+    <div class="frame-counter" id="frame-counter">Frames: 0</div>
+  </div>
+  <div class="sidebar">
+    <div class="card">
+      <div class="card-title">Detection Status</div>
+      <div class="status-row">
+        <span class="status-label">Face present</span>
+        <span class="status-value" id="s-face">—</span>
+      </div>
+      <div class="status-row">
+        <span class="status-label">Gaze direction</span>
+        <span class="status-value" id="s-gaze">—</span>
+      </div>
+      <div class="status-row">
+        <span class="status-label">Eyes open</span>
+        <span class="status-value" id="s-eyes">—</span>
+      </div>
+      <div class="status-row">
+        <span class="status-label">Mouth moving</span>
+        <span class="status-value" id="s-mouth">—</span>
+      </div>
+      <div class="status-row">
+        <span class="status-label">Multiple faces</span>
+        <span class="status-value" id="s-multi">—</span>
+      </div>
+      <div class="status-row">
+        <span class="status-label">Object detected</span>
+        <span class="status-value" id="s-obj">—</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title">Violation Log</div>
+      <div class="vlog" id="vlog">
+        <div class="vlog-empty">No violations yet</div>
+      </div>
+    </div>
+  </div>
+</main>
+<script>
+  function updateClock() {
+    document.getElementById('clock').textContent =
+      new Date().toLocaleTimeString('en-GB', {hour12: false});
+  }
+  setInterval(updateClock, 1000);
+  updateClock();
+  let lastViolationCount = 0;
+  function cls(ok, warn) {
+    if (ok === true)  return 'ok';
+    if (warn === true) return 'warn';
+    return 'bad';
+  }
+  function setVal(id, text, cssClass) {
+    const el = document.getElementById(id);
+    el.textContent = text;
+    el.className = 'status-value ' + cssClass;
+  }
+  function setTag(id, text, cssClass) {
+    const el = document.getElementById(id);
+    el.textContent = text;
+    el.className = 'overlay-tag ' + cssClass;
+  }
+  async function poll() {
+    try {
+      const r = await fetch('/api/status');
+      const d = await r.json();
+      setTag('tag-face',  'Face: ' + (d.face_present ? 'Yes' : 'No'),
+             d.face_present ? 'ok' : 'bad');
+      setTag('tag-gaze',  'Gaze: ' + d.gaze_direction,
+             d.gaze_direction === 'Center' ? 'ok' : 'warn');
+      setTag('tag-eyes',  'Eyes: ' + (d.eye_open ? 'Open' : 'Closed'),
+             d.eye_open ? 'ok' : 'warn');
+      setTag('tag-mouth', 'Mouth: ' + (d.mouth_moving ? 'Moving' : 'Still'),
+             d.mouth_moving ? 'warn' : 'ok');
+      setVal('s-face',  d.face_present ? 'Present' : 'Absent',
+             d.face_present ? 'ok' : 'bad');
+      setVal('s-gaze',  d.gaze_direction,
+             d.gaze_direction === 'Center' ? 'ok' : 'warn');
+      setVal('s-eyes',  d.eye_open ? 'Open' : 'Closed',
+             d.eye_open ? 'ok' : 'warn');
+      setVal('s-mouth', d.mouth_moving ? 'Moving' : 'Still',
+             !d.mouth_moving ? 'ok' : 'warn');
+      setVal('s-multi', d.multiple_faces ? 'Detected' : 'None',
+             !d.multiple_faces ? 'ok' : 'bad');
+      setVal('s-obj',   d.objects_detected ? 'Detected' : 'None',
+             !d.objects_detected ? 'ok' : 'bad');
+      const banner = document.getElementById('violation-banner');
+      if (d.violation_type) {
+        banner.classList.add('show');
+        document.getElementById('violation-text').textContent =
+          d.violation_type.replace(/_/g, ' ') +
+          (d.violation_time ? '  ·  ' + d.violation_time : '');
+      } else {
+        banner.classList.remove('show');
+      }
+      if (d.violations && d.violations.length !== lastViolationCount) {
+        lastViolationCount = d.violations.length;
+        const vlog = document.getElementById('vlog');
+        if (d.violations.length === 0) {
+          vlog.innerHTML = '<div class="vlog-empty">No violations yet</div>';
+        } else {
+          vlog.innerHTML = [...d.violations].reverse().map(v =>
+            `<div class="vlog-item">
+               <span class="vlog-type">${v.type.replace(/_/g,' ')}</span>
+               <span class="vlog-time">${v.time}</span>
+             </div>`
+          ).join('');
+        }
+      }
+      document.getElementById('frame-counter').textContent =
+        'Frames processed: ' + (d.frame_count || 0).toLocaleString();
+    } catch(e) {}
+  }
+  setInterval(poll, 800);
+  poll();
+</script>
+</body>
+</html>

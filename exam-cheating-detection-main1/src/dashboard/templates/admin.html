@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>ExamGuard — Admin Panel</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --bg:      #0a0c0f;
+    --surface: #111418;
+    --card:    #161b22;
+    --border:  #21262d;
+    --text:    #e6edf3;
+    --muted:   #8b949e;
+    --green:   #3fb950;
+    --amber:   #d29922;
+    --red:     #f85149;
+    --blue:    #58a6ff;
+    --mono:    'Space Mono', monospace;
+    --sans:    'DM Sans', sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    min-height: 100vh;
+    padding: 20px;
+  }
+  .container { max-width: 1000px; margin: 0 auto; }
+  h1 { text-align: center; margin-bottom: 24px; font-family: var(--mono); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  .card h2 { color: var(--blue); margin-bottom: 10px; }
+  input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--surface);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 14px;
+  }
+  textarea { min-height: 80px; resize: vertical; }
+  input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: var(--blue);
+  }
+  button {
+    background: var(--blue);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all .2s;
+  }
+  button:hover { background: #4a7cfa; transform: translateY(-1px); }
+  .btn-green { background: var(--green); }
+  .btn-green:hover { background: #2ea043; }
+  .btn-red { background: var(--red); }
+  .btn-red:hover { background: #da3633; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 10px; text-align: left; border-bottom: 1px solid var(--border); }
+  th { background: var(--surface); font-family: var(--mono); font-size: 12px; letter-spacing: .5px; text-transform: uppercase; }
+  .logs {
+    max-height: 300px;
+    overflow-y: auto;
+    background: var(--surface);
+    padding: 10px;
+    border-radius: 5px;
+    font-family: var(--mono);
+    font-size: 12px;
+    white-space: pre-wrap;
+  }
+  .exam-status {
+    font-family: var(--mono);
+    font-size: 14px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    display: inline-block;
+    margin-bottom: 12px;
+  }
+  .exam-status.active {
+    background: rgba(63,185,80,.12);
+    color: var(--green);
+    border: 1px solid rgba(63,185,80,.3);
+  }
+  .exam-status.inactive {
+    background: rgba(248,81,73,.1);
+    color: var(--red);
+    border: 1px solid rgba(248,81,73,.3);
+  }
+  .nav-links {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin-bottom: 24px;
+  }
+  .nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 6px;
+    transition: all .2s;
+  }
+  .nav-links a:hover, .nav-links a.active {
+    color: var(--text);
+    background: var(--card);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Admin Panel</h1>
+
+  <div class="nav-links">
+    <a href="/">Dashboard</a>
+    <a href="/student">Student</a>
+    <a href="/admin" class="active">Admin</a>
+  </div>
+  
+  <!-- Exam Control -->
+  <div class="card">
+    <h2>Exam Control</h2>
+    <div id="examStatus" class="exam-status inactive">Exam Status: Loading...</div>
+    <div>
+      <button id="startExamBtn" class="btn-green">▶ Start Exam</button>
+      <button id="stopExamBtn" class="btn-red">■ Stop Exam</button>
+    </div>
+  </div>
+
+  <!-- Add Question -->
+  <div class="card">
+    <h2>Add Question</h2>
+    <form id="questionForm">
+      <textarea id="question" placeholder="Enter your question here..." required></textarea>
+      <input type="text" id="optionA" placeholder="Option A" required>
+      <input type="text" id="optionB" placeholder="Option B" required>
+      <input type="text" id="optionC" placeholder="Option C" required>
+      <input type="text" id="optionD" placeholder="Option D" required>
+      <select id="correctAnswer" required>
+        <option value="">Select Correct Answer</option>
+        <option value="A">A</option>
+        <option value="B">B</option>
+        <option value="C">C</option>
+        <option value="D">D</option>
+      </select>
+      <button type="submit">Add Question</button>
+    </form>
+  </div>
+
+  <!-- Questions List -->
+  <div class="card">
+    <h2>Questions in Database</h2>
+    <table id="questionsTable">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Question</th>
+          <th>A</th>
+          <th>B</th>
+          <th>C</th>
+          <th>D</th>
+          <th>Answer</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p id="noQuestions" style="color:var(--amber);margin-top:10px;display:none;">⚠ No questions added yet. Add questions before starting the exam.</p>
+  </div>
+  
+  <!-- Student Results -->
+  <div class="card">
+    <h2>Student Results</h2>
+    <table id="resultsTable">
+      <thead>
+        <tr>
+          <th>Student</th>
+          <th>Score</th>
+          <th>Violations</th>
+          <th>Time</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  
+  <!-- Violation Logs -->
+  <div class="card">
+    <h2>Violation Logs</h2>
+    <div class="logs" id="logs">Loading...</div>
+  </div>
+</div>
+
+<script>
+  // Add Question
+  document.getElementById('questionForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const formData = new FormData();
+    formData.append('question', document.getElementById('question').value);
+    formData.append('option_a', document.getElementById('optionA').value);
+    formData.append('option_b', document.getElementById('optionB').value);
+    formData.append('option_c', document.getElementById('optionC').value);
+    formData.append('option_d', document.getElementById('optionD').value);
+    formData.append('correct_answer', document.getElementById('correctAnswer').value);
+    
+    await fetch('/add_question', { method: 'POST', body: formData });
+    alert('Question added successfully!');
+    document.getElementById('questionForm').reset();
+    loadQuestions();
+    loadResults();
+  });
+
+  // Start Exam
+  document.getElementById('startExamBtn').addEventListener('click', async () => {
+    await fetch('/start_exam', { method: 'POST' });
+    loadExamStatus();
+    alert('Exam started! Students can now see questions.');
+  });
+
+  // Stop Exam
+  document.getElementById('stopExamBtn').addEventListener('click', async () => {
+    await fetch('/stop_exam', { method: 'POST' });
+    loadExamStatus();
+    alert('Exam stopped! Students can no longer access questions.');
+  });
+
+  async function loadExamStatus() {
+    const response = await fetch('/get_exam_status');
+    const data = await response.json();
+    const el = document.getElementById('examStatus');
+    const isActive = data.status === 'active';
+    el.textContent = `Exam Status: ${data.status.toUpperCase()}`;
+    el.className = 'exam-status ' + (isActive ? 'active' : 'inactive');
+  }
+
+  async function loadQuestions() {
+    const response = await fetch('/get_questions');
+    const questions = await response.json();
+    const tbody = document.querySelector('#questionsTable tbody');
+    const noQ = document.getElementById('noQuestions');
+    tbody.innerHTML = '';
+    if (questions.length === 0) {
+      noQ.style.display = 'block';
+    } else {
+      noQ.style.display = 'none';
+      questions.forEach(q => {
+        tbody.innerHTML += `<tr>
+          <td>${q[0]}</td>
+          <td>${q[1]}</td>
+          <td>${q[2]}</td>
+          <td>${q[3]}</td>
+          <td>${q[4]}</td>
+          <td>${q[5]}</td>
+          <td style="color:var(--green);font-weight:bold;">${q[6]}</td>
+        </tr>`;
+      });
+    }
+  }
+
+  async function loadResults() {
+    const response = await fetch('/get_results');
+    const results = await response.json();
+    const tbody = document.querySelector('#resultsTable tbody');
+    tbody.innerHTML = '';
+    results.forEach(result => {
+      tbody.innerHTML += `<tr>
+        <td>${result.student_name}</td>
+        <td>${result.score}/${result.total}</td>
+        <td>${result.violations}</td>
+        <td>${result.timestamp}</td>
+      </tr>`;
+    });
+  }
+
+  async function loadLogs() {
+    try {
+      const r = await fetch('/api/alerts');
+      const alerts = await r.json();
+      document.getElementById('logs').textContent = alerts.length > 0 ? alerts.join('\n') : 'No violations logged yet.';
+    } catch(e) {
+      document.getElementById('logs').textContent = 'Error loading logs';
+    }
+  }
+  
+  // Initial load
+  loadExamStatus();
+  loadQuestions();
+  loadResults();
+  loadLogs();
+  setInterval(loadLogs, 5000);
+  setInterval(loadExamStatus, 5000);
+</script>
+</body>
+</html>

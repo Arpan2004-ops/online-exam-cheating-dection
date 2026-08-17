@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Student Dashboard</h1>
+<p style="color: var(--text-muted); margin-bottom: 2rem;">Explore available quizzes and start your assessment!</p>
+
+<div class="grid">
+    {% if quizzes %}
+        {% for quiz in quizzes %}
+        <div class="quiz-card">
+            <div>
+                <h3>{{ quiz.title }}</h3>
+                <div class="meta"><b>{{ quiz.duration }} Minutes</b> limit</div>
+            </div>
+            <a href="/start_quiz/{{ quiz.id }}" class="btn btn-primary btn-block">Start Quiz</a>
+        </div>
+        {% endfor %}
+    {% else %}
+        <div class="card" style="grid-column: span 3; text-align: center; padding: 3rem;">
+            <p style="color: var(--text-muted);">No quizzes are available right now. Please check back later!</p>
+        </div>
+    {% endif %}
+</div>
+
+{% if session.get('last_score') is not none %}
+<div class="card" style="margin-top: 3rem; background: rgba(88, 166, 255, 0.05);">
+    <h2>Your Last Attempt</h2>
+    <div style="display: flex; align-items: center; justify-content: space-between;">
+        <span style="font-size: 1.2rem;">Score: <b>{{ session.get('last_score') }} / {{ session.get('last_total') }}</b></span>
+        <a href="/result" class="btn btn-primary" style="font-size: 0.8rem;">Review Answers</a>
+    </div>
+</div>
+{% endif %}
+{% endblock %}

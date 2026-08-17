@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>ExamGuard — Student Quiz</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --bg:      #0a0c0f;
+    --surface: #111418;
+    --card:    #161b22;
+    --border:  #21262d;
+    --text:    #e6edf3;
+    --muted:   #8b949e;
+    --green:   #3fb950;
+    --amber:   #d29922;
+    --red:     #f85149;
+    --blue:    #58a6ff;
+    --mono:    'Space Mono', monospace;
+    --sans:    'DM Sans', sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    min-height: 100vh;
+    padding: 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  .question { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+  .question h3 { color: var(--blue); margin-bottom: 10px; }
+  .options { margin-top: 10px; }
+  .option { display: block; margin-bottom: 5px; }
+  input[type="radio"] { margin-right: 10px; }
+  button { background: var(--blue); color: var(--text); border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+  button:hover { background: #4a7cfa; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Student Quiz</h1>
+  <form id="quiz-form">
+    <div class="question">
+      <h3>1. What is the capital of France?</h3>
+      <div class="options">
+        <label class="option"><input type="radio" name="q1" value="a"> Paris</label>
+        <label class="option"><input type="radio" name="q1" value="b"> London</label>
+        <label class="option"><input type="radio" name="q1" value="c"> Berlin</label>
+      </div>
+    </div>
+    <div class="question">
+      <h3>2. What is 2 + 2?</h3>
+      <div class="options">
+        <label class="option"><input type="radio" name="q2" value="a"> 3</label>
+        <label class="option"><input type="radio" name="q2" value="b"> 4</label>
+        <label class="option"><input type="radio" name="q2" value="c"> 5</label>
+      </div>
+    </div>
+    <button type="submit">Submit Quiz</button>
+  </form>
+</div>
+<script>
+  document.getElementById('quiz-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Quiz submitted!');
+  });
+</script>
+</body>
+</html>

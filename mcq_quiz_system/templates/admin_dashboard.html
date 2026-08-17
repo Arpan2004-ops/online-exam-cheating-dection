@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="header-action" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+    <h1>Admin Dashboard</h1>
+    <a href="/create_quiz" class="btn btn-primary">+ New Quiz</a>
+</div>
+
+<div class="card" style="margin-bottom: 2rem;">
+    <h2>Current Quizzes</h2>
+    {% if quizzes %}
+    <div class="grid">
+        {% for quiz in quizzes %}
+        <div class="quiz-card">
+            <div>
+                <h3>{{ quiz.title }}</h3>
+                <div class="meta">Duration: {{ quiz.duration }} mins</div>
+            </div>
+            <a href="/add_question/{{ quiz.id }}" class="btn btn-success" style="font-size: 0.8rem;">Add more questions</a>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <p style="color: var(--text-muted); text-align: center; padding: 2rem;">No quizzes created yet. Start by clicking "+ New Quiz".</p>
+    {% endif %}
+</div>
+
+<div class="card">
+    <h2>Student Performance</h2>
+    {% if results %}
+    <table>
+        <thead>
+            <tr>
+                <th>Student</th>
+                <th>Quiz</th>
+                <th>Score</th>
+                <th>Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for r in results %}
+            <tr>
+                <td><b>{{ r.username }}</b></td>
+                <td>{{ r.title }}</td>
+                <td>
+                    <span class="score-badge {{ 'score-high' if (r.score/r.total) >= 0.5 else 'score-low' }}">
+                        {{ r.score }} / {{ r.total }}
+                    </span>
+                </td>
+                <td style="font-size: 0.8rem; color: var(--text-muted);">{{ r.timestamp }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <p style="color: var(--text-muted); text-align: center; padding: 2rem;">No student submissions yet.</p>
+    {% endif %}
+</div>
+{% endblock %}

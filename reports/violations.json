@@ -1,0 +1,1598 @@
+[
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211310_832287",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211311_078282",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211311_131148",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211311_186063",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_005041",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_178424",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_239456",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_271403",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_307368",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_402950",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_451977",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_486257",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_517009",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_548622",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_656526",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_691083",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_730624",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_773551",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_835116",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_935912",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211516_973983",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_017969",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_171609",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_207417",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_268746",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_300961",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_333638",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_406175",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_446376",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_520076",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_554302",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_606320",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_641814",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_683078",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_749928",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_781314",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_851900",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_885590",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_926403",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211517_990690",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_047129",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_088934",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_124996",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_200938",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_311477",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_358607",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_402962",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_441289",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_493235",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_561569",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_593389",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_625124",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_658209",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_708766",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_799866",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_847538",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_926224",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211518_974049",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_008958",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_075259",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_124354",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_157483",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_192566",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_230471",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_290382",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_352940",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_388131",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_422564",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_464969",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_557029",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_594581",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_626883",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_659489",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_706701",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_811270",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_855653",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_900819",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211519_946531",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_010055",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_071364",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_116110",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_154435",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_190567",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_241663",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_312767",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_363360",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_399567",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_454426",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_492505",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_555747",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_591352",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_625855",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_698945",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_750056",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_848482",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_928836",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211520_975532",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_012670",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_049536",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_125481",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_161804",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_197961",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_231114",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_267323",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_368744",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_420054",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_458632",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_488287",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_519337",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_606146",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_645239",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_677208",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_710851",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_745195",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_855954",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_899743",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211521_945827",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_003855",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_083909",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_145747",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_183344",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_218340",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_251381",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_302874",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_368852",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_410483",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_450725",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_533516",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_577308",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_659969",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_735989",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_771323",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_817324",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_865473",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211522_973199",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_023546",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_068601",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_102051",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_139970",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_223957",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_256119",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_305149",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_352463",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_434820",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_532792",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_591104",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_658492",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_692963",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_729850",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_789618",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_826154",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_879187",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_916033",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211523_966152",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_047710",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_119356",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_163985",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_212726",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_266878",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_402321",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_441784",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_491702",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_533850",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_599655",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_672050",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_715483",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_754311",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_807531",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_847285",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_913136",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211524_960920",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_015731",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_070245",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_109310",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_178182",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_231285",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_269495",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_329501",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_371745",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_464493",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_530123",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_571717",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_609860",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_671901",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_740554",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_785543",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_822697",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_878073",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_917319",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211525_990524",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211526_034185",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211526_223778",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211526_263710",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211526_298061",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211526_392429",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211526_471509",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211526_512825",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211526_785375",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211526_839731",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "OBJECT_DETECTED",
+    "timestamp": "20260817_211533_837845",
+    "metadata": {
+      "frame": "{'face_present': True, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': True}"
+    }
+  },
+  {
+    "type": "OBJECT_DETECTED",
+    "timestamp": "20260817_211534_127190",
+    "metadata": {
+      "frame": "{'face_present': True, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': True}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211547_050600",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211547_246939",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211547_295079",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211547_342185",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211547_395868",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211547_521283",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211547_572085",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211547_620367",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211547_672737",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211547_748545",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211548_738702",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211548_784866",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211548_832145",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211548_902760",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211548_959706",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "OBJECT_DETECTED",
+    "timestamp": "20260817_211549_687444",
+    "metadata": {
+      "frame": "{'face_present': True, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': True}"
+    }
+  },
+  {
+    "type": "OBJECT_DETECTED",
+    "timestamp": "20260817_211549_975446",
+    "metadata": {
+      "frame": "{'face_present': True, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': True}"
+    }
+  },
+  {
+    "type": "OBJECT_DETECTED",
+    "timestamp": "20260817_211551_085706",
+    "metadata": {
+      "frame": "{'face_present': True, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': True}"
+    }
+  },
+  {
+    "type": "OBJECT_DETECTED",
+    "timestamp": "20260817_211551_337149",
+    "metadata": {
+      "frame": "{'face_present': True, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': True}"
+    }
+  },
+  {
+    "type": "OBJECT_DETECTED",
+    "timestamp": "20260817_211551_599031",
+    "metadata": {
+      "frame": "{'face_present': True, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': True}"
+    }
+  },
+  {
+    "type": "OBJECT_DETECTED",
+    "timestamp": "20260817_211551_818647",
+    "metadata": {
+      "frame": "{'face_present': True, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': True}"
+    }
+  },
+  {
+    "type": "OBJECT_DETECTED",
+    "timestamp": "20260817_211552_021424",
+    "metadata": {
+      "frame": "{'face_present': True, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': True}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211749_063864",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211749_267888",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211749_314023",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211749_361010",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  },
+  {
+    "type": "FACE_DISAPPEARED",
+    "timestamp": "20260817_211749_407167",
+    "metadata": {
+      "frame": "{'face_present': False, 'gaze_direction': 'center', 'eye_ratio': 0.3, 'mouth_moving': False, 'multiple_faces': False, 'objects_detected': False}"
+    }
+  }
+]
